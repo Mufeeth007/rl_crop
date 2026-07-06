@@ -1,0 +1,10 @@
+[
+  {
+    "claim_probability": 5.1577970284294734e-17,
+    "tcn_prediction": "No Claim",
+    "prediction_class": 0,
+    "farmer_id": "Farmer_10015",
+    "date": "2025-06-29",
+    "confidence_level": "Low"
+  }
+]
